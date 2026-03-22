@@ -15,6 +15,12 @@ let wallSpace = BlockSize / 1.5;    //khoi trong cua tuong, khoang cach giua cac
 let wallOffset = (BlockSize - wallSpace) / 2;   //duong line giua cac khoi dac, khoang cach tu khoi dac den khoi trong
 let wallInnerColor = 'black';
 
+const DIRECTION_RIGHT = 4;
+const DIRECTION_UP = 3;
+const DIRECTION_LEFT = 2;
+const DIRECTION_DOWN = 1;
+
+
 let map = [
     [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1],
     [1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1],
